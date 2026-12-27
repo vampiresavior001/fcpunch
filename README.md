@@ -13,7 +13,8 @@ Fightcade の `fcade.exe` のうち、**fbneo と Flycast の対戦の接続と�
 
 - **通信エラーで試合が止まらない**: 元の版は、試合中に通信エラーが 4 回出ると中継をやめます。
 - **Flycast の対戦が途中で止まるのを防ぐ**: 元の版では、開始から 6 分 46 秒か 25 分の所で、両方のゲームが止まることがあります。計算と PC の中の試験で確かめた段階で、実際の対戦で防げた例はまだありません。
-- **つながる回線の組み合わせを増やす**: 自分か相手が v6プラスなどの回線のときに、相手へ届く道を探します。2 人ともそういう回線のときは、2 人とも 0.3.3 以降を入れてください。模擬の回線で確かめた段階で、本物の回線ではまだ試していません。
+- **つながる回線の組み合わせを増やす**: 自分か相手が MAP-E の回線(v6プラス、OCN バーチャルコネクトなど)のときに、相手へ届く道を探します。
+- **MAP-E の人どうしでもつながるようにする**: 2 人とも送り先ごとにポートが変わるルーターだと、ふつうの穴あけではほとんどつながりません。2 人とも 0.3.3 以降を入れると、つながるまでの間だけ通信の窓口を増やして、互いに届く組を作ります。ルーターの作りによっては、つながらないこともあります。<br>この 2 つは、どちらも模擬の回線で確かめた段階です。MAP-E どうしは 223 戦すべてつながりましたが、本物の回線ではまだ試していません。
 - **相手は何も入れなくてよい**: 上の場合を除いて、相手が元の `fcade.exe` のままでも対戦できます。
 - **いつでも元に戻せる**: `restore.bat` で、元の `fcade.exe` に戻ります。
 
@@ -53,7 +54,8 @@ Spectating, replays and training still run on the original `fcade.exe`.
 
 - **Network errors do not stop the match**: the original stops relaying after 4 network errors in a match.
 - **Keeps Flycast matches from freezing midway**: with the original, both games can freeze 6 min 46 s or 25 min into a match. This was checked in simulations and in tests on one PC. No real match is known yet that it saved.
-- **Connects on more kinds of lines**: it looks for a way to your opponent when either of you is on a line such as v6 plus. If both of you are, both need 0.3.3 or later. So far this was tested on simulated lines only.
+- **Connects on more kinds of lines**: it looks for a way to your opponent when either of you is on a MAP-E line (in Japan, v6 plus or OCN Virtual Connect, for example).
+- **Connects two players who are both on MAP-E lines**: when both routers pick a new port for every destination, normal hole punching hardly ever works. If both of you have 0.3.3 or later, each side opens more sockets, only until the match connects, to find a pair that gets through both routers. With some routers it still does not connect.<br>Both of these have been tested on simulated lines only so far. Two players on MAP-E lines connected in all 223 matches there, but it has not been tried on real lines yet.
 - **Your opponent installs nothing**: except in that case, it works with an opponent on the normal `fcade.exe`.
 - **Easy to undo**: `restore.bat` puts the original `fcade.exe` back.
 
