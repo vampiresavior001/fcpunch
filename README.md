@@ -2,7 +2,7 @@
 
 [日本語](#日本語) / [English](#english)
 
-**[fcpunch-0.3.3-test8.zip](https://github.com/vampiresavior001/fcpunch/releases/download/v0.3.3-test8/fcpunch-0.3.3-test8.zip)** (8 MB, Windows 10 / 11)
+**[fcpunch-0.3.3-test9.zip](https://github.com/vampiresavior001/fcpunch/releases/download/v0.3.3-test9/fcpunch-0.3.3-test9.zip)** (8 MB, Windows 10 / 11)
 
 ## 日本語
 
@@ -35,7 +35,7 @@ Fightcade の `fcade.exe` のうち、**fbneo と Flycast の対戦の接続と�
 - 元の版は、Flycast の「試合終了」と、起動時の識別情報を、Fightcade のサーバーへ送っています。この版は、自分が受け持つ対戦では、どちらも送りません。ランクマッチの記録やアカウントの扱いに影響するかどうかは分かっていません。心配な場合は使わないでください。
 - ウイルス対策ソフトに止められたり、Windows の警告が出たりすることがあります。ソースは zip の `source` フォルダにあります。
 - 対戦の間、ルーターに UPnP でポートを開けてもらいます。相手の返事が遅いときは、Google と Cloudflare の公開の問い合わせ先(STUN)に、回線の性質を聞きます。問い合わせ先には、あなたの公開 IP アドレスが見えます。どちらも止められます(やり方は `README-ja.txt`)。
-- 0.3.3 の試験版は、まだ作者の環境でしか試していません。
+- 0.3.3 の試験版は、作者の環境以外での結果を、まだ確かめていません。
 
 くわしい説明は、zip の中の `README-ja.txt` にあります。
 
@@ -76,7 +76,7 @@ To undo, close the emulator and double-click `restore.bat`.
 - The original sends "match finished" for Flycast, and identifying information each time it starts, to Fightcade's server. For the matches it handles, this build sends neither. Whether that affects ranked records or how your account is treated is not known. If that worries you, do not use it.
 - Antivirus software may block it, and Windows may show a warning. The source is in the `source` folder of the zip.
 - During a match it asks your router to open ports by UPnP. If your opponent is slow to answer, it asks Google's and Cloudflare's public STUN servers about your line. Those servers see your public IP address. Both can be turned off (see `README-en.txt`).
-- The 0.3.3 test builds have been tried on the author's setup only.
+- Results of the 0.3.3 test builds are only known from the author's setup so far.
 
 The full description is in `README-en.txt` in the zip.
 
